@@ -29,17 +29,7 @@ Output (detected & counted):
 Pipeline complete. Detected objects: 3
 ```
 
-## Why edge-based contours instead of threshold-based
-
-An early version used the binary threshold output directly for contour
-detection. That failed on images where a light-colored object sits on a
-light background (or a dark object on a dark background) — the shape and
-background fall on the same side of the threshold and get merged into one
-contour. Switching to Canny edges (with light dilation to close gaps in the
-outlines) fixed this, since edge detection responds to local contrast
-changes rather than a single global brightness cutoff.
-
-## How to run it — step by step (no coding experience needed)
+## How to run it — step by step
 
 You don't need to know how to code to try this out. Just follow these steps
 in order.
@@ -88,14 +78,6 @@ file name.
 ## Stack
 
 Python, OpenCV, NumPy
-
-## What's changed recently
-
-- Added `requirements.txt` so dependencies install in one command instead
-  of guessing them from the README
-- Added an MIT license
-- Rewrote these run instructions so someone with no coding background can
-  follow them end to end
 
 ## Next step
 
